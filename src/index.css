@@ -1772,3 +1772,327 @@ p {
     transition: none !important;
   }
 }
+
+
+
+/* ---------- Contact Showcase Section ---------- */
+.contact-section {
+  padding: clamp(4.5rem, 9vw, 8rem) 0;
+  width: min(var(--container), calc(100% - (var(--gutter) * 2)));
+  margin-inline: auto;
+  scroll-margin-top: 5.5rem;
+}
+
+.contact-outer-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  box-shadow: var(--shadow-1);
+}
+
+/* Top Split Grid: Left Visual Showcase + Right Floating Info Card */
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: center;
+}
+
+/* Left Panel (Light Sage/Green-Tinted Backdrop like the screenshot) */
+.contact-visual-panel {
+  background: #eaf1ed;
+  border: 1px solid rgba(10, 10, 10, 0.06);
+  border-radius: var(--radius);
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 440px;
+}
+
+/* Left Column: 4 Stacked Rectangular Picture Cards */
+.rectangular-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  max-width: 280px;
+}
+
+.rectangular-card {
+  width: 100%;
+  background: var(--paper);
+  border: 1px solid rgba(10, 10, 10, 0.08);
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  box-shadow: 0 8px 20px -12px rgba(10, 10, 10, 0.25);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+
+.rectangular-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 26px -12px rgba(10, 10, 10, 0.32);
+}
+
+.rectangular-card-media {
+  width: 2.65rem;
+  height: 2.65rem;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--cream);
+  border: 1px solid var(--line);
+}
+
+.rectangular-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rectangular-card-text {
+  min-width: 0;
+}
+
+.rectangular-card-text h4 {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rectangular-card-text p {
+  font-size: 0.75rem;
+  color: var(--gray);
+  margin-top: 0.15rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Vertical Connector Line + Green Status Dot between Rectangles */
+.rectangular-connector {
+  position: relative;
+  width: 1.5px;
+  height: 1.35rem;
+  background: rgba(10, 10, 10, 0.18);
+}
+
+.rectangular-stack .rectangular-connector:nth-of-type(2)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--green-2);
+  box-shadow: 0 0 0 3px #eaf1ed;
+}
+
+/* Tall Showcase Frame (Mirrors the Phone Mockup in the Screenshot) */
+.showcase-frame {
+  width: 225px;
+  height: 390px;
+  flex-shrink: 0;
+  background: var(--ink);
+  border-radius: 34px;
+  padding: 9px;
+  box-shadow: 0 24px 48px -18px rgba(10, 10, 10, 0.45);
+  position: relative;
+}
+
+.showcase-frame::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 58px;
+  height: 14px;
+  background: var(--ink);
+  border-radius: 999px;
+  z-index: 2;
+}
+
+.showcase-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 26px;
+}
+
+/* Right Panel: Floating White Info Card */
+.contact-details-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(1.5rem, 2.5vw, 2.1rem);
+  box-shadow: 0 20px 50px -28px rgba(10, 10, 10, 0.22);
+}
+
+.contact-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.contact-header-icon {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-card-header h3 {
+  font-size: clamp(1.3rem, 2vw, 1.55rem);
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.contact-description {
+  margin-top: 1rem;
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--gray);
+}
+
+/* Breadcrumb Flow Pills */
+.contact-flow-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.25rem;
+  color: var(--gray);
+}
+
+.contact-flow-pills .pill {
+  padding: 0.3rem 0.68rem;
+  border-radius: 8px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+
+.contact-flow-pills .pill-active {
+  background: var(--green-2);
+  border-color: var(--green-2);
+  color: var(--white);
+}
+
+.contact-divider {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 1.35rem 0;
+}
+
+/* Checklist */
+.contact-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-checklist li {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.contact-checklist li svg {
+  color: var(--green-2);
+  flex-shrink: 0;
+}
+
+/* Bottom Channel Switcher Bar */
+.contact-channel-tabs {
+  margin-top: clamp(1.25rem, 2.5vw, 1.85rem);
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.05rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid transparent;
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--gray);
+  cursor: pointer;
+  transition: all 0.3s var(--ease);
+}
+
+.tab-btn:hover {
+  color: var(--ink);
+  background: var(--cream);
+}
+
+.tab-btn.active {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--ink);
+  box-shadow: 0 6px 16px -8px rgba(10, 10, 10, 0.25);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 980px) {
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-visual-panel {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-visual-panel {
+    flex-direction: column;
+  }
+
+  .rectangular-stack {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .showcase-frame {
+    width: 100%;
+    max-width: 260px;
+    height: 360px;
+  }
+}
