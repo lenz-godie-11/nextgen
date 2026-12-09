@@ -1,39 +1,69 @@
-const steps = [
-  { title: 'Observe', text: 'Watch the world and notice friction.' },
-  { title: 'Identify', text: 'Pinpoint the problem worth solving.' },
-  { title: 'Validate', text: 'Test assumptions with real people.' },
-  { title: 'Build', text: 'Create a working first version.' },
-  { title: 'Test', text: 'Measure, learn, and refine.' },
-  { title: 'Improve', text: 'Make it faster, clearer, better.' },
-  { title: 'Scale', text: 'Grow the impact that works.' },
+const processPhases = [
+  {
+    title: 'Discover & Frame',
+    description: 'Observe daily workflows, uncover hidden bottlenecks, and define problems worth solving.',
+    href: '#discover',
+  },
+  {
+    title: 'Prototype & Validate',
+    description: 'Build rapid working models and test core assumptions directly with real people.',
+    href: '#validate',
+  },
+  {
+    title: 'Refine & Expand',
+    description: 'Measure outcomes, sharpen performance, and scale solutions proven to work.',
+    href: '#scale',
+  },
 ]
 
 export function InnovationProcess() {
   return (
-    <section className="section section--ink" id="process" aria-labelledby="process-title">
+    <section
+      className="section process-editorial"
+      id="process"
+      aria-labelledby="process-title"
+    >
       <div className="container">
-        <div className="section-head">
-          <p className="eyebrow">Our innovation process</p>
-          <h2 id="process-title" className="h2">
-            A continuous cycle for building better solutions
-          </h2>
-          <p className="lead">
-            We follow a disciplined innovation cycle that keeps us focused on real needs, tested
-            ideas, and solutions that can grow with time.
-          </p>
-        </div>
+        <hr className="process-editorial__top-rule" />
 
-        <div className="journey" role="list" aria-label="Innovation cycle">
-          <span className="journey__line" aria-hidden="true" />
-          {steps.map((step, index) => (
-            <article className="journey__step" role="listitem" key={step.title}>
-              <span className="journey__num" aria-hidden="true">
-                {index + 1}
-              </span>
-              <div className="journey__title">{step.title}</div>
-              <p className="journey__text">{step.text}</p>
-            </article>
-          ))}
+        <div className="process-editorial__grid">
+          {/* Left Column: Main Heading, Accent Line, Lead & CTA */}
+          <div className="process-editorial__main">
+            <h2 id="process-title" className="process-editorial__heading">
+              How we build
+            </h2>
+            <span className="process-editorial__rule" aria-hidden="true" />
+            <p className="process-editorial__lead">
+              A disciplined, repeatable cycle that turns early observations into reliable tools built to grow.
+            </p>
+            <a href="#contact" className="process-editorial__cta">
+              Start a project
+            </a>
+          </div>
+
+          {/* Right Column: Divided List with Pink Arrow Badges */}
+          <aside className="process-editorial__side" aria-label="Innovation phases">
+            <p className="process-editorial__eyebrow">OUR CYCLE</p>
+
+            <div className="process-editorial__list" role="list">
+              {processPhases.map((phase) => (
+                <a
+                  key={phase.title}
+                  href={phase.href}
+                  role="listitem"
+                  className="process-editorial__item"
+                >
+                  <div className="process-editorial__item-copy">
+                    <h3 className="process-editorial__item-title">{phase.title}</h3>
+                    <p className="process-editorial__item-desc">{phase.description}</p>
+                  </div>
+                  <span className="process-editorial__badge" aria-hidden="true">
+                    ↗
+                  </span>
+                </a>
+              ))}
+            </div>
+          </aside>
         </div>
       </div>
     </section>
