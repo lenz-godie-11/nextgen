@@ -1,5 +1,23 @@
 import { brand } from '../data'
 
+const pillars = [
+  {
+    title: 'Local',
+    description:
+      'Technology shaped by the realities of our communities—built around local context, culture, and everyday needs in Tanzania and beyond.',
+  },
+  {
+    title: 'Accessible',
+    description:
+      'Solutions designed to work smoothly across devices and connectivity limits, reaching people and businesses wherever they are.',
+  },
+  {
+    title: 'Practical',
+    description:
+      'Innovation measured by real-world results: solving hard operational problems, creating measurable value, and serving the people who rely on it.',
+  },
+]
+
 export function About() {
   return (
     <section className="section about-editorial" id="about" aria-labelledby="about-title">
@@ -46,6 +64,17 @@ export function About() {
                 </span>
               </a>
             </p>
+          </div>
+
+          {/* 3-Column Pillars Row */}
+          <div className="about-editorial__pillars">
+            {pillars.map((pillar) => (
+              <div className="about-editorial__pillar" key={pillar.title}>
+                <span className="about-editorial__pillar-dash" aria-hidden="true" />
+                <h3>{pillar.title}</h3>
+                <p>{pillar.description}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

@@ -2445,3 +2445,48 @@ p {
   color: var(--white);
   transform: translate(2px, -2px);
 }
+
+
+/* 3-Column Pillars Row below About Prose */
+.about-editorial__pillars {
+  margin-top: clamp(3rem, 6vw, 4.25rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.about-editorial__pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-editorial__pillar-dash {
+  width: 1.75rem;
+  height: 2.5px;
+  border-radius: 999px;
+  background: var(--green-2);
+  margin-bottom: 1rem;
+}
+
+.about-editorial__pillar h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.65rem;
+}
+
+.about-editorial__pillar p {
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: var(--gray);
+}
+
+@media (max-width: 680px) {
+  .about-editorial__pillars {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
