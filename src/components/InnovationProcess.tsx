@@ -37,7 +37,7 @@ export function InnovationProcess() {
               A disciplined, repeatable cycle that turns early observations into reliable tools built to grow.
             </p>
             <a href="#contact" className="process-editorial__cta">
-              Start a project
+              Get in Touch
             </a>
           </div>
 
