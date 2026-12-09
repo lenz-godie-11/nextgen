@@ -2,44 +2,51 @@ import { brand } from '../data'
 
 export function About() {
   return (
-    <section className="section" id="about" aria-labelledby="about-title">
+    <section className="section about-editorial" id="about" aria-labelledby="about-title">
       <div className="container">
-        <div className="section-head">
-          <p className="eyebrow">About us</p>
-          <h2 id="about-title" className="h2">
-            A problem-solving startup built for <span className="highlight">meaningful impact</span>
-          </h2>
-        </div>
+        <div className="about-editorial__inner">
+          <p className="about-editorial__eyebrow" id="about-title">
+            Who we are
+          </p>
 
-        <div className="about__grid">
-          <div className="about__body">
-            <div className="about__index" aria-hidden="true">
-              01
-            </div>
-            <p className="about__statement">{brand.description}</p>
-            <p className="muted">
+          {/* Featured Tinted Quote Box */}
+          <blockquote className="about-editorial__quote-box">
+            <span className="about-editorial__quote-mark about-editorial__quote-mark--open" aria-hidden="true">
+              “
+            </span>
+            <p className="about-editorial__quote-text">
+              We are a problem-solving startup built for meaningful impact, and we believe technology should serve everyone.
+            </p>
+            <span className="about-editorial__quote-mark about-editorial__quote-mark--close" aria-hidden="true">
+              ”
+            </span>
+          </blockquote>
+
+          {/* Stacked Paragraphs Below */}
+          <div className="about-editorial__prose">
+            <p>{brand.description}</p>
+
+            <p>
               We exist to observe the challenges around us, understand where opportunity lives inside
               those challenges, and use technology to build solutions that are practical, useful, and
-              scalable. Our work is guided by curiosity, creativity, and a commitment to creating
-              measurable value.
+              scalable. That belief drives how we work: curious, creative, and always asking who
+              benefits.
             </p>
-            <p className="muted">{brand.belief}</p>
-          </div>
 
-          <aside className="about__side">
-            <h3>Why we exist</h3>
+            <p>{brand.belief}</p>
+
             <p>
               NEXT GEN INNOVATORS transforms real-world challenges into practical technology
               solutions. We see difficult problems not as dead ends, but as opportunities for
-              innovation, progress, and impact.
+              innovation, progress, and measurable impact.{' '}
+              <a href="#what-we-do" className="about-editorial__read-more">
+                <span>Read more</span>
+                <span className="about-editorial__arrow" aria-hidden="true">
+                  ↗
+                </span>
+              </a>
             </p>
-            <ul className="about__list">
-              <li>Identify meaningful real-world problems.</li>
-              <li>Discover opportunities through ideas and technology.</li>
-              <li>Build solutions people, businesses, and communities can use.</li>
-              <li>Create value that can be measured and improved over time.</li>
-            </ul>
-          </aside>
+          </div>
         </div>
       </div>
     </section>
