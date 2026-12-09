@@ -1,64 +1,71 @@
-const steps = [
+const focusAreas = [
   {
-    title: 'Problem',
-    text: 'Observe real challenges and understand what people need.',
+    number: '01',
+    category: 'DISCOVERY',
+    title: 'Problem & opportunity research',
+    text: 'We observe real challenges across communities and businesses to understand what people truly need.',
+    href: '#process',
   },
   {
-    title: 'Idea',
-    text: 'Explore possibilities with curiosity and creative thinking.',
+    number: '02',
+    category: 'IDEATION',
+    title: 'Creative concept & system design',
+    text: 'We explore possibilities with curiosity and creative thinking to shape practical digital workflows.',
+    href: '#process',
   },
   {
-    title: 'Technology',
-    text: 'Apply the right tools, systems, and technical knowledge.',
+    number: '03',
+    category: 'ENGINEERING',
+    title: 'Scalable software & technology',
+    text: 'We apply the right tools, modern architectures, and technical knowledge to build reliable products.',
+    href: '#projects',
   },
   {
-    title: 'Solution',
-    text: 'Build practical, usable, and scalable solutions.',
-  },
-  {
-    title: 'Impact',
-    text: 'Create measurable value for people and society.',
+    number: '04',
+    category: 'IMPACT',
+    title: 'Measurable value for society',
+    text: 'We deliver usable solutions that solve hard operational problems and create lasting impact.',
+    href: '#contact',
   },
 ]
 
 export function WhatWeDo() {
   return (
-    <section className="section section--ink" id="what-we-do" aria-labelledby="whatwedo-title">
+    <section className="section whatwedo-editorial" id="what-we-do" aria-labelledby="whatwedo-title">
       <div className="container">
-        <div className="section-head section-head--split">
-          <div>
-            <p className="eyebrow">What we do</p>
-            <h2 id="whatwedo-title" className="h2">
-              From real-world problems to real, working technology
+        <div className="whatwedo-editorial__inner">
+          {/* Centered Header */}
+          <header className="whatwedo-editorial__head">
+            <h2 id="whatwedo-title" className="whatwedo-editorial__title">
+              What we do
             </h2>
-          </div>
-          <div>
-            <p className="lead">
-              Our approach isn&apos;t limited to one technology, language, or industry. We choose the
-              methods and tools that best fit the problem, the users, and the impact we want to
-              create.
+            <span className="whatwedo-editorial__dash" aria-hidden="true" />
+            <p className="whatwedo-editorial__lead">
+              We turn real-world challenges into practical, working technology that creates
+              meaningful impact for people and businesses.
             </p>
+          </header>
+
+          {/* 2-Column Editorial Grid */}
+          <div className="whatwedo-editorial__grid">
+            {focusAreas.map((item) => (
+              <a href={item.href} className="whatwedo-editorial__item" key={item.number}>
+                <div className="whatwedo-editorial__top">
+                  <span className="whatwedo-editorial__meta">
+                    <strong className="whatwedo-editorial__num">{item.number}</strong>{' '}
+                    <span className="whatwedo-editorial__cat">{item.category}</span>
+                  </span>
+
+                  <span className="whatwedo-editorial__arrow" aria-hidden="true">
+                    ↗
+                  </span>
+                </div>
+
+                <h3 className="whatwedo-editorial__item-title">{item.title}</h3>
+                <p className="whatwedo-editorial__item-text">{item.text}</p>
+              </a>
+            ))}
           </div>
-        </div>
-
-        <div className="flow">
-          {steps.map((step, index) => (
-            <article className="flow__step" key={step.title}>
-              <span className="flow__num">{String(index + 1).padStart(2, '0')}</span>
-              <h3 className="flow__title">{step.title}</h3>
-              <p className="flow__text">{step.text}</p>
-              {index < steps.length - 1 ? (
-                <span className="flow__connector" aria-hidden="true">
-                  →
-                </span>
-              ) : null}
-            </article>
-          ))}
-        </div>
-
-        <div className="flow__bar" aria-label="Innovation formula">
-          <span>Problem</span> <b>+</b> <span>Idea</span> <b>+</b> <span>Technology</span>{' '}
-          <b>=</b> <span>Solution</span> <b>→</b> <span>Impact</span>
         </div>
       </div>
     </section>
