@@ -5,7 +5,7 @@ const slides = [
   {
     src: '/assets/jamali.jpg',
     alt: 'Jamali building practical digital solutions',
-    caption: 'NEXT GEN INNOVATORS',
+    caption: 'next gen innovators',
   },
 ]
 
