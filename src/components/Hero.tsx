@@ -2,87 +2,43 @@ import { brand } from '../data'
 
 export function Hero() {
   return (
-    <section className="hero" id="home" aria-labelledby="hero-title">
-      <div className="container hero__grid">
-        <div className="hero__content">
-          <p className="hero__kicker">
-            <span className="hero__kicker-dot" aria-hidden="true" />
-            Technology-driven innovation startup
-          </p>
-
-          <h1 id="hero-title" className="hero__title">
-            Turning
+    <section className="nile-hero" id="home" aria-labelledby="hero-title">
+      <div className="container nile-hero__grid">
+        {/* Left Column: Clean Editorial Typography & Crisp Rectangular Buttons */}
+        <div className="nile-hero__content">
+          <h1 id="hero-title" className="nile-hero__title">
+            Turning{' '}
+            <span className="nile-hero__accent">
+              impossible
+              <br />
+              ideas
+            </span>{' '}
+            into
             <br />
-            <span className="hero__title-accent">Impossible</span>
-            <br />
-            into Possible.
+            reality.
           </h1>
 
-          <p className="lead hero__desc">{brand.description}</p>
+          <p className="nile-hero__desc">{brand.description}</p>
 
-          <div className="hero__actions">
-            <a className="btn btn--primary" href="#projects">
+          <div className="nile-hero__actions">
+            <a className="nile-btn nile-btn--primary" href="#projects">
               Explore Our Work
-              
             </a>
-            <a className="btn btn--ghost" href="#contact">
+            <a className="nile-btn nile-btn--outline" href="#contact">
               Get in Touch
             </a>
           </div>
-
-          <div className="hero__stats" aria-label="Company highlights">
-            <div className="hero__stat">
-              <span className="hero__stat-label">Focus</span>
-              <span className="hero__stat-value">Real-world problems</span>
-            </div>
-            <div className="hero__stat">
-              <span className="hero__stat-label">Approach</span>
-              <span className="hero__stat-value">Technology + ideas</span>
-            </div>
-            <div className="hero__stat">
-              <span className="hero__stat-label">Goal</span>
-              <span className="hero__stat-value">Measurable impact</span>
-            </div>
-          </div>
         </div>
 
-        <div className="hero__art">
-          <div className="hero__stage">
-            <div className="hero__shape hero__shape--blob" aria-hidden="true" />
-            <div className="hero__shape hero__shape--ring" aria-hidden="true" />
-            <div className="hero__shape hero__shape--square" aria-hidden="true" />
-            <div className="hero__shape hero__shape--dot" aria-hidden="true" />
-            <div className="hero__shape hero__shape--grid" aria-hidden="true" />
-
-            <div className="hero__logo-card">
-              <img className="hero__logo" src={brand.logo} alt="" />
-            </div>
-
-            <span className="hero__badge hero__badge--a">
-              <span className="hero__kicker-dot" aria-hidden="true" />
-              Build
-            </span>
-            <span className="hero__badge hero__badge--b">Scale → Impact</span>
+        {/* Right Column: Translucent Overlapping Concentric Rings */}
+        <div className="nile-hero__art" aria-hidden="true">
+          <div className="nile-rings">
+            <span className="nile-ring nile-ring--1" />
+            <span className="nile-ring nile-ring--2" />
+            <span className="nile-ring nile-ring--3" />
           </div>
         </div>
       </div>
     </section>
-  )
-}
-
-export function Marquee() {
-  const items = ['Innovation', 'Technology', 'AI & Software', 'Digital Products', 'Real Impact']
-  const loop = [...items, ...items]
-
-  return (
-    <div className="marquee" aria-hidden="true">
-      <div className="marquee__track">
-        {loop.map((item, index) => (
-          <span className="marquee__item" key={`${item}-${index}`}>
-            {item}
-          </span>
-        ))}
-      </div>
-    </div>
   )
 }

@@ -23,27 +23,23 @@ export function Header() {
   }, [])
 
   return (
-    <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
+    <header className={`site-header nile-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="container nav">
-        <a className="brand" href="#home" onClick={() => setOpen(false)}>
-          <img className="brand__logo" src={brand.logo} alt="NEXT GEN INNOVATORS logo" />
-          <span className="brand__text">
-            <span className="brand__name">{brand.name}</span>
-            <span className="brand__tag">{brand.tagline}</span>
-          </span>
+        <a className="brand nile-brand" href="#home" onClick={() => setOpen(false)}>
+          <img className="brand__logo" src="../assets/logo1.jpg" alt="NEXT GEN INNOVATORS logo" />
+          <span className="nile-brand__name">{brand.name}</span>
         </a>
 
-        <nav className="nav__links" aria-label="Primary">
+        <nav className="nav__links nile-nav__links" aria-label="Primary">
           {links.map((link) => (
-            <a key={link.href} className="nav__link" href={link.href}>
+            <a key={link.href} className="nav__link nile-nav__link" href={link.href}>
               {link.label}
             </a>
           ))}
         </nav>
 
-        <a className="btn btn--primary nav__cta" href="#contact">
+        <a className="nile-btn nile-btn--primary nav__cta" href="#contact">
           Let&apos;s Talk
-          
         </a>
 
         <button
@@ -72,12 +68,11 @@ export function Header() {
               </a>
             ))}
             <a
-              className="btn btn--primary mobile-menu__cta"
+              className="nile-btn nile-btn--primary mobile-menu__cta"
               href="#contact"
               onClick={() => setOpen(false)}
             >
               Let&apos;s Talk
-              
             </a>
           </nav>
         </div>
