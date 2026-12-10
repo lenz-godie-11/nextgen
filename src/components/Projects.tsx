@@ -1,11 +1,7 @@
 import { useState } from 'react'
 
 const slides = [
-  {
-    src: '/assets/emmil.png',
-    alt: 'Emmil collaborating in the Next Gen Innovators lab',
-    caption: 'NEXT GEN INNOVATORS',
-  },
+ 
   {
     src: '/assets/jamali.jpg',
     alt: 'Jamali building practical digital solutions',
