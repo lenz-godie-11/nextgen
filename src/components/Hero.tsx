@@ -24,7 +24,7 @@ export function Hero() {
             <a className="nile-btn nile-btn--primary" href="#projects">
               Explore Our Work
             </a>
-            <a className="nile-btn nile-btn--outline" href="#contact">
+            <a className="nile-btn nile-btn--outline" href="#footer">
               Get in Touch
             </a>
           </div>
