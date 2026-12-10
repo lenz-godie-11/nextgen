@@ -4,8 +4,6 @@ interface VisualCardItem {
   id: string;
   title: string;
   subtitle: string;
-  imageSrc: string;
-  imageAlt: string;
 }
 
 const LEFT_RECTANGULAR_CARDS: VisualCardItem[] = [
@@ -13,29 +11,21 @@ const LEFT_RECTANGULAR_CARDS: VisualCardItem[] = [
     id: 'rect-1',
     title: 'Direct Inquiry',
     subtitle: 'Send us a quick message',
-    imageSrc: '/assets/emmil.png',
-    imageAlt: 'Emmil team member',
   },
   {
     id: 'rect-2',
     title: 'Instant Routing',
     subtitle: 'Connected to the right team',
-    imageSrc: '/assets/jamali.jpg',
-    imageAlt: 'Jamali team member',
   },
   {
     id: 'rect-3',
     title: '24/7 Availability',
     subtitle: 'Reach us from anywhere',
-    imageSrc: '/assets/logo2.jpg',
-    imageAlt: 'NextGen brand visual',
   },
   {
     id: 'rect-4',
     title: 'Fast Response',
     subtitle: 'Feedback straight to you',
-    imageSrc: '/assets/next-gen-innovators-logo.jpg',
-    imageAlt: 'NextGen Innovators logo',
   },
 ];
 
@@ -97,17 +87,14 @@ export const Contact: React.FC = () => {
         {/* Top Split Grid: Left Visual Showcase + Right Info Card */}
         <div className="contact-main-grid">
           
-          {/* Left Panel: 4 Stacked Rectangular Picture Cards + Tall Vertical Picture */}
+          {/* Left Panel: 4 Stacked Rectangular Cards + Tall Vertical Picture */}
           <div className="contact-visual-panel">
             
-            {/* Left Column: 4 Stacked Rectangular Cards with Pictures */}
+            {/* Left Column: 4 Stacked Rectangular Cards (Text Only) */}
             <div className="rectangular-stack">
               {LEFT_RECTANGULAR_CARDS.map((item, index) => (
                 <React.Fragment key={item.id}>
                   <div className="rectangular-card">
-                    <div className="rectangular-card-media">
-                      <img src={item.imageSrc} alt={item.imageAlt} />
-                    </div>
                     <div className="rectangular-card-text">
                       <h4>{item.title}</h4>
                       <p>{item.subtitle}</p>
@@ -192,7 +179,7 @@ export const Contact: React.FC = () => {
             <button
               key={channel.id}
               type="button"
-              className={activeChannel === channel.id ? 'tab-btn active' : 'tab-btn'}
+              className={`tab-btn ${activeChannel === channel.id ? 'active' : ''}`}
               onClick={() => setActiveChannel(channel.id)}
             >
               {channel.icon}
@@ -205,5 +192,3 @@ export const Contact: React.FC = () => {
     </section>
   );
 };
-
-export default Contact;
