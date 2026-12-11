@@ -18,9 +18,9 @@
   --gray: #6b6b6b;
   --gray-2: #9a978d;
 
-  --green: #22c55e;
-  --green-2: #16a34a;
-  --green-soft: rgba(34, 197, 94, 0.18);
+  --green: #f40c3f;
+  --green-2: #e11d48;
+  --green-soft: #ffe4e6;
   --navy: #002866;
   --cyan: #01cafe;
   --pink: #fd2e5c;
@@ -2413,7 +2413,7 @@ p {
   position: relative;
   margin: 0;
   padding: clamp(2.4rem, 5vw, 3.25rem) clamp(1.75rem, 4vw, 2.75rem);
-  background: rgba(34, 197, 94, 0.08);
+  background: rgba(244, 12, 63, 0.06);
   border-left: 3.5px solid var(--green-2);
   border-radius: 14px;
 }
