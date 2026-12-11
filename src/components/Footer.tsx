@@ -31,7 +31,7 @@ const legalLinks = [
 
 export function Footer() {
   return (
-    <footer className="site-footer">
+    <footer id="contact" className="site-footer">
       <div className="container">
         <div className="footer__top">
           {/* Left Column: Brand, Description, Social Icons & Partner Badges */}
