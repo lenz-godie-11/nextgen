@@ -3351,3 +3351,30 @@ p {
   }
 }
 
+
+
+/* Compact Header CTA Button */
+.nile-header .nav__cta {
+  padding: 0.32rem 0.78rem !important;
+  font-size: 0.78rem !important;
+  line-height: 1.2 !important;
+  min-height: unset !important;
+  height: auto !important;
+  align-self: center;
+  border-radius: 5px;
+  box-shadow: none;
+  white-space: nowrap;
+}
+
+/* Compact Header CTA Button */
+.nile-header .nav__cta {
+  padding: 0.32rem 0.78rem !important;
+  font-size: 0.78rem !important;
+  line-height: 1.2 !important;
+  min-height: unset !important;
+  height: auto !important;
+  align-self: center;
+  border-radius: 5px;
+  box-shadow: none;
+  white-space: nowrap;
+}
