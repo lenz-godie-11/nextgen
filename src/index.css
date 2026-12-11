@@ -50,7 +50,7 @@
   --dur: 0.55s;
 
   /* Type */
-  --font-display: "Space Grotesk", "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, sans-serif;
   --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
 
   font: 17px/1.6 var(--font-body);
