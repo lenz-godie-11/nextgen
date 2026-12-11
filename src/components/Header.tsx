@@ -8,7 +8,7 @@ const links = [
   { href: '#process', label: 'Process' },
   { href: '#values', label: 'Values' },
   { href: '#projects', label: 'Projects' },
-  { href: '#footer', label: 'Contact' },
+  { href: '#contact', label: 'Contact' },
 ]
 
 export function Header() {
